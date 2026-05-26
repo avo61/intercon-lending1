@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Интеркон - интернет на дачу</title>
+    <meta
+      name="description"
+      content="Интеркон подключает быстрый интернет на дачу: проверка адреса, монтаж, настройка Wi-Fi и сезонные акции."
+    >
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="intercon-theme.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="intercon-theme">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Интеркон">
+        <img class="brand-logo" src="intercon-logo.svg" alt="Интеркон">
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#promos">Акции</a>
+        <a href="#plans">Тарифы</a>
+        <a href="#how">Как подключаем</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <a class="header-phone" href="tel:+79000000000">+7 900 000-00-00</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Интернет на дачу">
+        <div class="hero-content">
+          <p class="eyebrow">Сезонное подключение для дачи и загородного дома</p>
+          <h1>Интернет на дачу за 1-2 дня</h1>
+          <p class="hero-text">
+            Подключим стабильный интернет для работы, камер, ТВ и всей семьи. Проверим адрес,
+            подберём тариф, привезём оборудование и настроим Wi-Fi там, где вы отдыхаете.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#lead">Проверить адрес дачи</a>
+            <a class="button button-secondary" href="#promos">Смотреть акции</a>
+          </div>
+          <dl class="hero-stats" aria-label="Преимущества подключения">
+            <div>
+              <dt>1-2 дня</dt>
+              <dd>выезд инженера</dd>
+            </div>
+            <div>
+              <dt>до 500 Мбит/с</dt>
+              <dd>для дома и участка</dd>
+            </div>
+            <div>
+              <dt>0 ₽</dt>
+              <dd>монтаж по акции</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="lead-card intercon-panel" id="lead" aria-label="Заявка на подключение дачи">
+          <p class="card-label">Проверка адреса</p>
+          <h2>Узнайте, доступно ли подключение</h2>
+          <p>Оставьте контакты, и менеджер Интеркон уточнит техническую возможность для вашей дачи.</p>
+          <label>
+            Имя
+            <input type="text" name="name" placeholder="Алексей" autocomplete="name" required>
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7 900 000-00-00" autocomplete="tel" required>
+          </label>
+          <label>
+            Адрес дачи
+            <input type="text" name="address" placeholder="СНТ, улица, участок" autocomplete="street-address" required>
+          </label>
+          <button class="button button-primary" type="submit">Отправить заявку</button>
+          <p class="form-note" id="formStatus" aria-live="polite">Ответим в рабочее время в течение 15 минут.</p>
+        </form>
+      </section>
+
+      <section class="section intro">
+        <div>
+          <p class="eyebrow">Дача без компромиссов</p>
+          <h2>Связь для отдыха, работы и безопасности участка</h2>
+        </div>
+        <p>
+          Интернет на даче нужен не только для фильмов. Он держит видеосвязь, удалённую работу,
+          умные камеры, датчики, детские планшеты и вечерний онлайн-кинотеатр без просадок.
+        </p>
+      </section>
+
+      <section class="section promos" id="promos" aria-label="Акции">
+        <div class="section-heading">
+          <p class="eyebrow">Акции сезона</p>
+          <h2>Подключиться сейчас выгоднее</h2>
+        </div>
+        <div class="promo-grid">
+          <article class="promo-card promo-card-main">
+            <span class="promo-tag">Хит сезона</span>
+            <h3>Монтаж от 0 ₽</h3>
+            <p>При оплате 3 месяцев сразу базовый монтаж линии для дачи может быть бесплатным.</p>
+            <a class="button button-primary" href="#lead">Забрать акцию</a>
+          </article>
+          <article class="promo-card">
+            <span class="promo-tag">Бонус</span>
+            <h3>Роутер на сезон</h3>
+            <p>Подберём оборудование, настроим Wi-Fi и проверим покрытие в доме, беседке и рабочей зоне.</p>
+          </article>
+          <article class="promo-card">
+            <span class="promo-tag">До конца лета</span>
+            <h3>Скидка 20%</h3>
+            <p>Для новых подключений на дачных направлениях действует сезонная скидка на абонентскую плату.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section features" aria-label="Преимущества Интеркон">
+        <article class="feature-card intercon-panel">
+          <span class="icon">01</span>
+          <h3>Проверяем адрес</h3>
+          <p>Смотрим доступность линии, расстояние до узла связи и лучший способ ввода кабеля на участок.</p>
+        </article>
+        <article class="feature-card intercon-panel">
+          <span class="icon">02</span>
+          <h3>Монтируем аккуратно</h3>
+          <p>Согласуем маршрут, заводим кабель в дом и оставляем чистую, понятную схему подключения.</p>
+        </article>
+        <article class="feature-card intercon-panel">
+          <span class="icon">03</span>
+          <h3>Настраиваем Wi-Fi</h3>
+          <p>Подключаем роутер, защищаем сеть паролем и проверяем скорость на ваших устройствах.</p>
+        </article>
+      </section>
+
+      <section class="section plans" id="plans">
+        <div class="section-heading">
+          <p class="eyebrow">Тарифы для дачи</p>
+          <h2>Скорость под ваш сезонный сценарий</h2>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card intercon-panel">
+            <h3>Дача 100</h3>
+            <p class="speed">100 Мбит/с</p>
+            <p>Для мессенджеров, музыки, навигации, камер и одного-двух онлайн-видео.</p>
+            <strong>от 650 ₽/мес.</strong>
+          </article>
+          <article class="plan-card plan-card-accent intercon-panel">
+            <p class="badge">Популярный</p>
+            <h3>Дача 300</h3>
+            <p class="speed">300 Мбит/с</p>
+            <p>Для семьи, удалённой работы, ТВ, игр и гостей, которые тоже хотят Wi-Fi.</p>
+            <strong>от 850 ₽/мес.</strong>
+          </article>
+          <article class="plan-card intercon-panel">
+            <h3>Дача 500</h3>
+            <p class="speed">500 Мбит/с</p>
+            <p>Для большого участка, нескольких камер, видеоконференций и множества устройств.</p>
+            <strong>от 1150 ₽/мес.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section calculator" aria-label="Калькулятор тарифа">
+        <div>
+          <p class="eyebrow">Быстрый подбор</p>
+          <h2>Сколько устройств будет на даче?</h2>
+          <p>Учтите телефоны, телевизоры, камеры, ноутбуки, умные колонки и устройства гостей.</p>
+        </div>
+        <div class="calc-panel">
+          <label for="devicesRange">Устройства: <strong id="devicesValue">8</strong></label>
+          <input id="devicesRange" type="range" min="2" max="40" value="8">
+          <div class="calc-result">
+            <span id="recommendation">Рекомендуем Дача 300</span>
+            <strong id="speedValue">300 Мбит/с</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section steps" id="how">
+        <div class="section-heading">
+          <p class="eyebrow">Как подключаем</p>
+          <h2>От заявки до рабочего Wi-Fi на участке</h2>
+        </div>
+        <ol class="step-list">
+          <li class="intercon-panel">
+            <span>1</span>
+            <h3>Проверяем направление</h3>
+            <p>Уточняем СНТ, улицу, номер участка и техническую возможность подключения.</p>
+          </li>
+          <li class="intercon-panel">
+            <span>2</span>
+            <h3>Назначаем монтаж</h3>
+            <p>Выбираем удобный день, согласуем ввод кабеля и место для роутера.</p>
+          </li>
+          <li class="intercon-panel">
+            <span>3</span>
+            <h3>Запускаем интернет</h3>
+            <p>Настраиваем оборудование, проверяем скорость и показываем, как управлять сетью.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section coverage">
+        <div class="coverage-media" aria-hidden="true"></div>
+        <div>
+          <p class="eyebrow">Дом, веранда, двор</p>
+          <h2>Wi-Fi можно расширить на весь участок</h2>
+          <p>
+            Если сигнал нужен в бане, беседке или у ворот, добавим точку доступа или mesh-систему.
+            Подскажем, где поставить оборудование, чтобы сеть не пропадала за стенами и на улице.
+          </p>
+          <a class="button button-secondary" href="#lead">Проверить участок</a>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Частые вопросы</h2>
+        </div>
+        <details>
+          <summary>Можно подключить дачу только на сезон?</summary>
+          <p>Да, менеджер подберёт подходящий тариф и расскажет, какие сезонные условия доступны по адресу.</p>
+        </details>
+        <details>
+          <summary>Интернет будет работать с камерами?</summary>
+          <p>Да. При подборе тарифа учитываем камеры, облачную запись, уведомления и удалённый просмотр.</p>
+        </details>
+        <details>
+          <summary>Что входит в монтаж?</summary>
+          <p>Проверка маршрута, прокладка линии, ввод в дом, подключение оборудования и тест скорости.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand" href="#top" aria-label="Интеркон">
+          <img class="brand-logo" src="intercon-logo.svg" alt="Интеркон">
+        </a>
+        <p>Интернет на дачу, в коттедж и загородный дом.</p>
+      </div>
+      <a href="tel:+79000000000">+7 900 000-00-00</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

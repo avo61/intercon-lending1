@@ -1,0 +1,125 @@
+@font-face {
+  font-family: "Calibri";
+  font-style: normal;
+  font-weight: 300;
+  src:
+    url("https://intercon.ru/assets/css/fonts/Calibri-Light.woff2") format("woff2"),
+    url("https://intercon.ru/assets/css/fonts/Calibri-Light.woff") format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Calibri";
+  font-style: normal;
+  font-weight: 400;
+  src:
+    url("https://intercon.ru/assets/css/fonts/Calibri.woff2") format("woff2"),
+    url("https://intercon.ru/assets/css/fonts/Calibri.woff") format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Calibri";
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("https://intercon.ru/assets/css/fonts/Calibri-Bold.woff2") format("woff2"),
+    url("https://intercon.ru/assets/css/fonts/Calibri-Bold.woff") format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Magistral";
+  font-style: normal;
+  font-weight: 500;
+  src:
+    url("https://intercon.ru/assets/css/fonts/Magistral-Medium.woff2") format("woff2"),
+    url("https://intercon.ru/assets/css/fonts/Magistral-Medium.woff") format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Magistral";
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("https://intercon.ru/assets/css/fonts/Magistral-Bold.woff2") format("woff2"),
+    url("https://intercon.ru/assets/css/fonts/Magistral-Bold.woff") format("woff");
+  font-display: swap;
+}
+
+:root {
+  --intercon-font-body: "Calibri", Arial, Helvetica, sans-serif;
+  --intercon-font-heading: "Magistral", "Calibri", Arial, Helvetica, sans-serif;
+
+  --intercon-color-orange: #ff7300;
+  --intercon-color-orange-hover: #ee6e04;
+  --intercon-color-light: #fafafa;
+  --intercon-color-dark: #1e1f20;
+  --intercon-color-gray: #cdcdcd;
+  --intercon-color-gray-alt: #ededed;
+  --intercon-color-white: #ffffff;
+  --intercon-color-error: #ed4242;
+
+  --intercon-text-main: var(--intercon-color-dark);
+  --intercon-text-inverse: var(--intercon-color-light);
+  --intercon-background-page: var(--intercon-color-light);
+  --intercon-background-panel: var(--intercon-color-white);
+  --intercon-border-color: var(--intercon-color-gray);
+
+  --intercon-radius-small: 4px;
+  --intercon-radius-pill: 999px;
+}
+
+.intercon-theme {
+  background: var(--intercon-background-page);
+  color: var(--intercon-text-main);
+  font-family: var(--intercon-font-body);
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.intercon-theme h1,
+.intercon-theme h2,
+.intercon-theme h3,
+.intercon-heading {
+  color: var(--intercon-text-main);
+  font-family: var(--intercon-font-heading);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.intercon-theme a {
+  color: inherit;
+}
+
+.intercon-theme .intercon-button,
+.intercon-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--intercon-radius-small);
+  padding: 12px 22px;
+  background: var(--intercon-color-orange);
+  color: var(--intercon-text-inverse);
+  cursor: pointer;
+  font-family: var(--intercon-font-body);
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.intercon-theme .intercon-button:hover,
+.intercon-button:hover {
+  background: var(--intercon-color-orange-hover);
+}
+
+.intercon-theme .intercon-panel,
+.intercon-panel {
+  border: 1px solid var(--intercon-border-color);
+  border-radius: var(--intercon-radius-small);
+  background: var(--intercon-background-panel);
+  color: var(--intercon-text-main);
+}
